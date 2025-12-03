@@ -49,8 +49,9 @@ DiffLens AI Server는 LLM 기반 지능형 패널 검색 및 분석 서비스입
 
 ```bash
 # 저장소 클론 (서브모듈 포함)
-git clone --recurse-submodules https://github.com/SW-DiffLens/be-sub.git
-cd be-sub
+git clone --recurse-submodules https://github.com/hansung-sw-capstone-2025-2/2025_8_A_BE_SUB.git
+cd 2025_8_A_BE_SUB
+
 
 # 가상환경 생성 및 활성화
 python -m venv venv
