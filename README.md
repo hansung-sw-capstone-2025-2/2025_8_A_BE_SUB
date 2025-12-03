@@ -96,7 +96,7 @@ docker run -p 8000:8000 --env-file .env difflens-ai
 ## Project Structure
 
 ```
-be-sub/
+2025_8_A_BE_SUB/
 ├── app/
 │   └── main.py              # AI 서브모듈 로더
 ├── ai/                      # AI 서브모듈 (git submodule)
@@ -176,7 +176,7 @@ git push
 ### 서브모듈 포함 클론
 
 ```bash
-git clone --recurse-submodules https://github.com/SW-DiffLens/be-sub.git
+git clone --recurse-submodules https://github.com/hansung-sw-capstone-2025-2/2025_8_A_BE_SUB.git
 ```
 
 ## License
